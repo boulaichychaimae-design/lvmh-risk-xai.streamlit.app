@@ -20,8 +20,8 @@ st.markdown("**Asset:** Louis Vuitton (`MOH.F`) | **Initial Capital:** $1,000,00
 def load_data():
     sim_df = pd.read_csv("simulation_results.csv")
     preds_df = pd.read_csv("test_predictions.csv")
-    test_df = pd.read_csv("data_prepared/test.csv")
-    with open("blockchain_audit.json", "r", encoding="utf-8") as f:
+    test_df = pd.read_csv("test.csv")
+    with open("Blockchain_Audit.json", "r", encoding="utf-8") as f:
         chain = json.load(f)
     return sim_df, preds_df, test_df, chain
 
