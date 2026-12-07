@@ -1,0 +1,25 @@
+{
+    "timestamp": "2026-12-07 19:54:48",
+    "asset": "LVMH (MOH.F)",
+    "risk_metrics": {
+        "VaR_95_pct": -2.77,
+        "CVaR_95_pct": -4.33
+    },
+    "xai_feature_importance": {
+        "Return": 0.18813,
+        "Log_Return": 0.102977,
+        "Volatility_10": 0.0,
+        "Volatility_20": 0.0,
+        "Price_SMA10_Ratio": 0.36058,
+        "Price_SMA50_Ratio": 0.163669,
+        "RSI": 0.0,
+        "MACD": 0.398451,
+        "MACD_Signal": 0.0,
+        "Volume_Ratio": 0.0
+    },
+    "forecast_30d": {
+        "last_known_price_usd": 709.7,
+        "projected_day_30_price_usd": 739.55
+    },
+    "report_sha256_hash": "875c0bf5ecb9c187e3bac9ecaa52bf0cf2df18e48e2084989d45a4d3e75d7380"
+}
