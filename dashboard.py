@@ -267,4 +267,4 @@ with st.expander("Inspect Raw JSON Block Data (Professor Audit View)"):
 # SECTION 5: EXPLORATORY DATA ANALYSIS (EDA)
 # ==========================================
 st.header("5. Exploratory Data Analysis (EDA)")
-st.image("data_prepared/eda_plots.png", caption="Louis Vuitton (MOH.F) Adjusted Close Price & Daily Logarithmic Returns Distribution", use_container_width=True)
+st.image("eda_plots.png", caption="Louis Vuitton (MOH.F) Adjusted Close Price & Daily Logarithmic Returns Distribution", use_container_width=True)
